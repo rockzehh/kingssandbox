@@ -1,6 +1,0 @@
-"VertexlitGeneric"
-{
-	"$basetexture" "models/bt/spawnpad/si_poisonzombie"
-	"$nodecal" 1
-	"$envmap" "CustomCubeMaps/simplespec"
-}
