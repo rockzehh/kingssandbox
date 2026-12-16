@@ -1,0 +1,12 @@
+"Vault"
+{
+	"Blacklist"
+	{
+		"alyx"		"blacklist"
+		"cake"		"blacklist"
+		"hoopie"		"blacklist"
+		"pineapple"		"blacklist"
+		"sbc"		"blacklist"
+		"delaware"		"blacklist"
+	}
+}

@@ -1,0 +1,17 @@
+[ProjectOptions]
+RelativeProject=0
+RelativeNoIncludes=1
+[Project]
+234dd189-cc8a-4b3a-b3a0-d85f7e223b74=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\include\ksb.inc
+99d0fb8d-2247-4b78-a788-d69ef1073b74=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb.sp
+91b30497-b7ec-48af-83b3-5cb34f973e0a=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\ksb_update.upd
+373ce81b-937a-4749-a0c3-c69201a3e386=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-bits.sp
+552ac1d7-e196-4a83-ad68-5b6050cda6cc=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-buildsaving.sp
+eb916595-e246-4c22-8373-0c3b21d70b63=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-cels.sp
+f37686c6-e8a7-4db0-ac86-095736764ee4=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-chat.sp
+f5d4b695-5733-4c20-99df-a657211c5e83=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-clientstorage.sp
+0a4126d0-2ce3-44cd-879c-1587e0ecc2ca=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-effects.sp
+53c722b9-fe1f-49e5-a19d-e62a261dc834=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-entity.sp
+77998e42-c129-4a71-831e-5cd4f7800f2f=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-help.sp
+1ed400c4-071e-495a-b9b4-03a7e94b75d5=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-hud.sp
+90eebcb4-a46c-48f6-a809-2a89d92356a3=C:\Users\z\Documents\SteamCMD\Servers\KSB-HL2DM\hl2mp\addons\sourcemod\scripting\ksb-land.sp
